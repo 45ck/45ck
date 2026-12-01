@@ -4,48 +4,51 @@ Manual edits to README.md will be overwritten.
 -->
 
 <p align="center">
-  <img src="./assets/banner.gif?v=a88ed6d1cdc0" alt="Calvin Kennedy banner" width="100%" />
+  <img src="./assets/header.png" alt="Calvin Kennedy, independent software developer. A progress bar runs from started, through 70% where most projects stall, to shipped." width="100%" />
 </p>
 
-<p align="center">
-  <i>Full-stack product engineering + AI engineering. Fast prototypes, production discipline.</i>
-</p>
+## Hi, I'm Calvin
 
-## 👋 Hey, I'm Calvin (@45ck)
+**Independent software developer. I help you finish and ship software you've already started.**
 
-I'm a **full-stack AI / product engineer**. I like building prototypes that turn into real systems: clean architecture, good DX, and measurable outcomes.
+Maybe you built most of it with Lovable, Bolt, Cursor or Claude Code. Maybe a previous developer left it at 70%. Either way, the last part is the hard part, and that's the part I do.
 
-### 🔗 Links
+I'm based in Newcastle, Australia, and work with clients Australia-wide.
 
-- 🌐 Portfolio: https://calvinkennedy.com
-- 🧠 Vibecord: https://vibecord.dev
-- ✉️ Email: hello@calvinkennedy.com (public)
-- 🧾 Tip: if email spam becomes annoying, I rotate aliases and keep forms behind a honeypot.
+### What I usually fix
 
-### 🧰 Toolbox
+- **Data rules:** Supabase row-level security, auth and roles, so one customer can't see another's data
+- **Payments:** Stripe checkout, webhooks and subscriptions that actually reconcile
+- **Releases:** builds, deploys, rollbacks and monitoring, so a launch isn't a gamble
+- **The handover:** tests, docs and a short note, so you're not stuck depending on me
 
-| Area | Tools |
+### How I work
+
+1. I read your code and tell you plainly what's blocking launch.
+2. We agree a weekly budget with a cap you set.
+3. I work in your repo, so you see every change as it happens.
+
+More detail and how to start: **[calvinkennedy.com](https://calvinkennedy.com)**
+
+---
+
+### Proof of work
+
+How I build and release my own site, including how a bad release gets rolled back: [calvinkennedy.com/how-i-work/this-site](https://calvinkennedy.com/how-i-work/this-site/)
+
+Open-source tools I built and use on client work:
+
+| Repo | What it does |
 | --- | --- |
-| Languages | `TypeScript` `JavaScript` `Go` `Python` `Rust` `C#` `C++` `Java` `PHP` |
-| Frontend | `Astro` `React` `Next.js` `Tailwind CSS` |
-| Backend | `Node.js` `Postgres` `Prisma` `Drizzle ORM` |
-| AI Engineering | `LLMs` `Agents` `Evals` `RAG` `Prompting` `Claude Code` `Skills` `Plugins` |
-| Infra | `Terraform` `AWS` `Docker` |
-| Testing | `Vitest` `Playwright` `Storybook` |
-| Quality | `noslop` `ESLint` `Prettier` `knip` `dependency-cruiser` |
-| Product | `Stripe` `Clerk` `Resend` |
+| [noslop](https://github.com/45ck/noslop) | One-command quality gates (lint, types, tests, coverage, audit) for 19 languages |
+| [manual-qa-machine](https://github.com/45ck/manual-qa-machine) | Records screenshots, console and network at every QA step, so bugs come with evidence |
+| [prompt-language](https://github.com/45ck/prompt-language) | Adds state, control flow and verification gates to Claude Code agents |
+| [Portarium](https://github.com/45ck/Portarium) | Control plane for approvals, policy and audit trails across business systems |
+| [demo-machine](https://github.com/45ck/demo-machine) | Turns a YAML script into a polished product demo video |
+| [skill-harness](https://github.com/45ck/skill-harness) | Installs 15+ engineering skill packs (security, QA, architecture) into coding agents |
 
----
-
-## 🔒 Closed-Source Products
-
-| Product | What it is | Stack | Status |
-| --- | --- | --- | --- |
-| [Vibecord](https://vibecord.dev) | Multi-tenant Discord bot builder + Minecraft server generation platform. | `TypeScript` `Node.js` `Prisma` `Postgres` | Active |
-
----
-
-## 🧪 What I'm Working On
+<details>
+<summary>All public repos</summary>
 
 | Repo | What it is | Stack | Stars | Topics |
 | --- | --- | --- | ---: | --- |
@@ -110,9 +113,7 @@ I'm a **full-stack AI / product engineer**. I like building prototypes that turn
 | [`claude-sdlc-plugin`](https://github.com/45ck/claude-sdlc-plugin) | Claude Code plugin for SDLC workflow automation with Storybook planning hub | `JavaScript` | ⭐ 0 |  |
 | [`shop-js-react`](https://github.com/45ck/shop-js-react) | A shop website which uses NextJS, MySQL, Typescript, and React | `TypeScript` | ⭐ 0 |  |
 
----
-
-## 🗃️ Inactive Public Repos (3+ months)
+#### Inactive (3+ months)
 
 <details>
 <summary>Show inactive repos</summary>
@@ -120,6 +121,14 @@ I'm a **full-stack AI / product engineer**. I like building prototypes that turn
 _No repos found._
 </details>
 
+</details>
+
 ---
+
+### Get in touch
+
+- Website: [calvinkennedy.com](https://calvinkennedy.com)
+- Email: hello@calvinkennedy.com
+- LinkedIn: [Calvin Kennedy](https://www.linkedin.com/in/calvin-kennedy-b08a82260/)
 
 _Last updated: 2026-04-23 05:42 UTC_
