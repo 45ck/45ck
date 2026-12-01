@@ -66,4 +66,3 @@ Open-source tools I built and use on client work:
 - Email: hello@calvinkennedy.com
 - LinkedIn: [Calvin Kennedy](https://www.linkedin.com/in/calvin-kennedy-b08a82260/)
 
-_Last updated: {{UPDATED_AT}}_
